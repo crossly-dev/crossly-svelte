@@ -1,0 +1,74 @@
+{
+  "name": "@crossly/svelte",
+  "version": "0.1.0",
+  "description": "Svelte 5 components for the Crossly embeddable storefront: catalog grid, buy button, Vault Markets index and mark. Typed props and callbacks, SSR-safe.",
+  "license": "MIT",
+  "author": "Crossly",
+  "homepage": "https://github.com/crossly-dev/crossly-svelte#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crossly-dev/crossly-svelte.git"
+  },
+  "bugs": {
+    "url": "https://github.com/crossly-dev/crossly-svelte/issues"
+  },
+  "keywords": [
+    "crossly",
+    "svelte",
+    "svelte5",
+    "sveltekit",
+    "storefront",
+    "embed",
+    "catalog",
+    "checkout",
+    "web-components",
+    "ecommerce"
+  ],
+  "type": "module",
+  "svelte": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "svelte": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "svelte-package -i src/lib -o dist",
+    "typecheck": "svelte-check --tsconfig ./tsconfig.json --threshold error",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@crossly/embed": "^0.1.0"
+  },
+  "peerDependencies": {
+    "svelte": "^5.0.0"
+  },
+  "devDependencies": {
+    "@sveltejs/package": "^3.0.3",
+    "@sveltejs/vite-plugin-svelte": "^7.3.0",
+    "@testing-library/svelte": "^5.4.0",
+    "jsdom": "^27.0.0",
+    "svelte": "^5.46.0",
+    "svelte-check": "^4.7.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.0",
+    "vitest": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
