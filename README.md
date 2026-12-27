@@ -1,25 +1,26 @@
-# @crossly/svelte
+<p align="center">
+  <a href="https://crossly.net"><img src="https://crossly.net/logo.png" alt="Crossly" height="64"></a>
+</p>
+<h1 align="center">@crossly/svelte</h1>
+<p align="center">Svelte 5 components for the Crossly embeddable storefront: catalog, buy button and Vault Markets widgets for your reselling inventory.</p>
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/official-sdk.svg" alt="Official Crossly SDK" height="28"></a><br>
+  <a href="https://www.npmjs.com/package/@crossly/svelte"><img src="https://img.shields.io/npm/v/@crossly/svelte" alt="npm"></a>
+  <a href="https://www.npmjs.com/package/@crossly/svelte"><img src="https://img.shields.io/npm/dm/@crossly/svelte" alt="npm downloads"></a>
+  <a href="https://github.com/crossly-dev/crossly-svelte/actions/workflows/ci.yml"><img src="https://github.com/crossly-dev/crossly-svelte/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/crossly-dev/crossly-svelte#compatibility"><img src="https://img.shields.io/badge/svelte-5-ff3e00" alt="Svelte 5"></a>
+  <a href="https://github.com/crossly-dev/crossly-svelte/blob/main/LICENSE"><img src="https://img.shields.io/github/license/crossly-dev/crossly-svelte" alt="License"></a>
+</p>
+<p align="center">
+  <a href="https://crossly.net/docs">Docs</a> ·
+  <a href="https://crossly.net/docs/ref-embeds">Guide</a> ·
+  <a href="https://crossly.net/register">Free account</a> ·
+  <a href="https://github.com/crossly-dev">All Crossly repos</a>
+</p>
 
-[![npm](https://img.shields.io/npm/v/@crossly/svelte?color=10b981&label=npm)](https://www.npmjs.com/package/@crossly/svelte)
-[![CI](https://github.com/crossly-dev/crossly-svelte/actions/workflows/ci.yml/badge.svg)](https://github.com/crossly-dev/crossly-svelte/actions/workflows/ci.yml)
-[![Svelte 5](https://img.shields.io/badge/svelte-5-ff3e00)](#compatibility)
-[![types](https://img.shields.io/npm/types/@crossly/svelte)](./src/lib/index.ts)
-[![license](https://img.shields.io/github/license/crossly-dev/crossly-svelte)](./LICENSE)
+## Quick start
 
-Svelte 5 components for the [Crossly](https://crossly.net) embeddable storefront. Put your Crossly listings, a buy
-button and Vault Markets price widgets on your own Svelte or SvelteKit site, with typed props and callback props.
-
-They wrap the custom elements from [`@crossly/embed`](https://github.com/crossly-dev/crossly-embed)
-(`<crossly-catalog>`, `<crossly-buy-button>`, `<crossly-index>`, `<crossly-mark>`). Every prop, event and
-default below comes from that package's source.
-
-- **SSR-safe.** Nothing touches `window` at import. The elements are registered in `onMount`. No `browser`
-  guards and no `ssr = false`.
-- **One request per mount.** Each element is created with all its attributes before it's connected.
-- **No payments on your page.** The buy button sends the buyer to a Crossly-hosted checkout.
-- **Public key only.** Uses a publishable key (`crossly_pk_live_…`). It is built to sit in page source.
-
-## Install
+### Install
 
 ```bash
 npm install @crossly/svelte
@@ -29,7 +30,7 @@ npm install @crossly/svelte
 `svelte` 5 is a peer dependency. `@crossly/embed` is installed with this package (see
 [Why `@crossly/embed` is a dependency](#why-crosslyembed-is-a-dependency)).
 
-## Quick start
+### Use it
 
 Mint a publishable key in **Crossly → Settings → Embeds**.
 
@@ -63,7 +64,22 @@ Mint a publishable key in **Crossly → Settings → Embeds**.
 <BuyButton listing="lst_123" label="Buy now" />
 ```
 
-More in [`examples/sveltekit`](./examples/sveltekit).
+More in [`examples/sveltekit`](https://github.com/crossly-dev/crossly-svelte/tree/main/examples/sveltekit).
+
+## Overview
+
+Svelte 5 components for the [Crossly](https://crossly.net) embeddable storefront. Put your Crossly listings, a buy
+button and Vault Markets price widgets on your own Svelte or SvelteKit site, with typed props and callback props.
+
+They wrap the custom elements from [`@crossly/embed`](https://github.com/crossly-dev/crossly-embed)
+(`<crossly-catalog>`, `<crossly-buy-button>`, `<crossly-index>`, `<crossly-mark>`). Every prop, event and
+default below comes from that package's source.
+
+- **SSR-safe.** Nothing touches `window` at import. The elements are registered in `onMount`. No `browser`
+  guards and no `ssr = false`.
+- **One request per mount.** Each element is created with all its attributes before it's connected.
+- **No payments on your page.** The buy button sends the buyer to a Crossly-hosted checkout.
+- **Public key only.** Uses a publishable key (`crossly_pk_live_…`). It is built to sit in page source.
 
 ## Components
 
@@ -227,4 +243,14 @@ it with itself. If your page also loads the hosted `embed.js`, nothing breaks.
 
 ## License
 
-[MIT](./LICENSE)
+[MIT](https://github.com/crossly-dev/crossly-svelte/blob/main/LICENSE)
+
+---
+
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/crossly.svg" alt="Crossly"></a>
+</p>
+<p align="center">
+  <b>Crossly</b>: list once, sell everywhere.<br>
+  <a href="https://crossly.net">Website</a> · <a href="https://crossly.net/docs">API docs</a> · <a href="https://github.com/crossly-dev/crossly-sdk">SDK</a> · <a href="https://github.com/crossly-dev/crossly-cli">CLI</a> · <a href="https://github.com/crossly-dev/crossly-mcp">MCP</a> · <a href="https://github.com/crossly-dev">All repos</a>
+</p>
